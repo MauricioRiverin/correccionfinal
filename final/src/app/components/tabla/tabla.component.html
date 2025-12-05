@@ -1,0 +1,21 @@
+<table class="autos" *ngIf="autos.length > 0">
+  <thead>
+    <tr>
+      <th>Marca</th>
+      <th>Modelo</th>
+      <th>Color</th>
+      <th>Tipo</th>
+      <th>Uso</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let auto of autos">
+      <td>{{ auto.marca }}</td>
+      <td>{{ auto.modelo }}</td>
+      <td>{{ auto.color }}</td>
+      <td>{{ auto.tipo }}</td>
+      <td>{{ auto.uso }}</td>
+    </tr>
+  </tbody>
+</table>
+

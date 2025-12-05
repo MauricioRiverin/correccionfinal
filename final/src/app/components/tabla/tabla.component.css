@@ -1,0 +1,40 @@
+.autos {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+}
+
+.autos thead {
+  background-color: #9933FF;
+  color: white;
+  text-align: left;
+}
+
+.autos thead th {
+  padding: 12px 15px;
+  border: 1px solid #660099;
+  border-radius: 4px 4px 0 0;
+}
+
+.autos tbody tr {
+  border-bottom: 1px solid #D1B3FF;
+  transition: background-color 0.3s;
+}
+
+.autos tbody tr:nth-child(even) {
+  background-color: #f7f0ff;
+}
+
+.autos tbody tr:hover {
+  background-color: #e0ccff;
+}
+
+.autos td {
+  padding: 10px 15px;
+  border: 1px solid #D1B3FF;
+}
+
+.autos th, .autos td {
+  text-align: center;
+}
